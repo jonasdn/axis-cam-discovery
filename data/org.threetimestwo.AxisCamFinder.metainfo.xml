@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.threetimestwo.AxisCamFinder</id>
+  <name>Axis Cam Finder</name>
+  <summary>Find Axis network cameras on your LAN</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <developer id="org.threetimestwo">
+    <name>Axis Cam Finder contributors</name>
+  </developer>
+  <description>
+    <p>
+      Axis Cam Finder discovers Axis network cameras and video encoders on
+      your local network using SSDP, mDNS/Bonjour, and an ARP-based MAC
+      vendor sweep, and lets you jump straight to each device's web
+      interface.
+    </p>
+    <p>
+      Axis Cam Finder is an independent, community-developed application
+      and is not affiliated with, endorsed by, or sponsored by Axis
+      Communications AB.
+    </p>
+  </description>
+  <launchable type="desktop-id">org.threetimestwo.AxisCamFinder.desktop</launchable>
+  <content_rating type="oars-1.1" />
+  <releases>
+    <release version="0.1.0" date="2026-07-16" />
+  </releases>
+</component>

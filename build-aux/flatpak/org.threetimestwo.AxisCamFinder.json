@@ -1,0 +1,34 @@
+{
+  "app-id": "org.threetimestwo.AxisCamFinder",
+  "runtime": "org.gnome.Platform",
+  "runtime-version": "50",
+  "sdk": "org.gnome.Sdk",
+  "sdk-extensions": ["org.freedesktop.Sdk.Extension.rust-stable"],
+  "command": "axis-cam-finder",
+  "finish-args": [
+    "--share=ipc",
+    "--socket=fallback-x11",
+    "--socket=wayland",
+    "--device=dri",
+    "--share=network"
+  ],
+  "build-options": {
+    "append-path": "/usr/lib/sdk/rust-stable/bin",
+    "env": {
+      "CARGO_HOME": "/run/build/axis-cam-finder/cargo"
+    }
+  },
+  "modules": [
+    {
+      "name": "axis-cam-finder",
+      "buildsystem": "meson",
+      "sources": [
+        {
+          "type": "dir",
+          "path": "../.."
+        },
+        "cargo-sources.json"
+      ]
+    }
+  ]
+}

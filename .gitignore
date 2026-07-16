@@ -1,0 +1,4 @@
+/target
+/builddir*
+/.flatpak-builder
+/.claude

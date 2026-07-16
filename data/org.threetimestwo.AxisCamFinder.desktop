@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Axis Cam Finder
+Comment=Find Axis network cameras on your LAN
+Exec=axis-cam-finder
+Icon=org.threetimestwo.AxisCamFinder
+Terminal=false
+Type=Application
+Categories=Network;Utility;GTK;
+Keywords=Axis;Camera;VAPIX;Discovery;ONVIF;
+StartupNotify=true
